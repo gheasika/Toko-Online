@@ -47,3 +47,11 @@ Aplikasi ini menyediakan fitur untuk melihat produk, mengelola keranjang belanja
 
 ## Tujuan Proyek
 Proyek ini bertujuan untuk menerapkan pemahaman mengenai pemrograman web, pengelolaan database, serta proses pengembangan aplikasi toko online sederhana.
+
+## 8. Pengembang
+
+**Ghea Sika Aurelia**
+
+Program Studi Sistem Informasi  
+Fakultas Teknologi Informasi  
+Universitas Teknologi Digital Indonesia
